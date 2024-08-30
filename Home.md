@@ -13,7 +13,7 @@ This wiki is your guide to unlocking the full potential of your Samsung Device t
 **Getting Started**
 
 1. **Prerequisites**
-   * Ensure your A146P is fully charged.
+   * Make sure your device is charged.
    * Back up all important data. 
    * Install necessary drivers on your computer (Samsung USB drivers, etc.)
    * Download the required tools and files (Odin, TWRP, custom ROM, etc.). These will be linked in the relevant sections.
